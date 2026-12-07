@@ -2,5 +2,8 @@
   "name": "CloudSync",
   "description": "Cross-device watch history and watch-status sync for CloudStream",
   "manifestVersion": 1,
-  "pluginLists": ["https://raw.githubusercontent.com/ahandro1/cloudsync-plugin/builds/plugins.json"]
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ahandro1/cloudsync-plugin/builds/plugins.json",
+    "https://raw.githubusercontent.com/ahandro1/cloudstream-random-episode-plugin/builds/plugins.json"
+  ]
 }
